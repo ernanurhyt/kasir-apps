@@ -34,8 +34,8 @@ const StrukModal = ({ showModal, onClose, data }) => {
 
   const {
     namaToko,
-    alamat='Jl. SP Plaza Batu Aji',
-    notelp='0877 8649 2761',
+    alamat='Jl. Wisma Buana Indah Sagulung',
+    notelp='0877-8649-2761',
     namaKasir,
     noAntrian,
     formatNoAntrian,
