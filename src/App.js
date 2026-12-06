@@ -21,7 +21,7 @@ export default class App extends Component {
     return (
       <BrowserRouter>
         <AuthProvider>
-          {/* <ComNavbar /> */}
+          <ComNavbar /> 
           <main>
               <Switch>
                 <Route exact path="/home" component={Home} /> 
